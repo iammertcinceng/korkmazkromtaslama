@@ -15,8 +15,8 @@ const oswald = Oswald({
 });
 
 export const metadata: Metadata = {
-  title: "MSA KORKMAZ | Silindir Taşlama ve Sert Krom Kaplama",
-  description: "Konya'da silindir taşlama, sert krom kaplama ve torna işleri. 24 saat açık sanayi atölyesi. Abdullah & Muammer Korkmaz.",
+  title: "MSA KORKMAZ | Silindirik Taşlama ve Sert Krom Kaplama",
+  description: "Konya'da silindir taşlama, sert krom kaplama, torna ve polisaj işlerinizde profesyonel çözüm ortağınız. 7/24 hizmet.",
 };
 
 export default function RootLayout({

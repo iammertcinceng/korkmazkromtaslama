@@ -4,7 +4,7 @@ import { Phone, MessageCircle, MapPin, Instagram, Mail, Facebook } from 'lucide-
 
 export default function Contact() {
     return (
-        <section id="contact" className="py-24 bg-dark-grey text-white relative skewed-top">
+        <section id="contact" className="py-24 bg-dark-grey text-white relative skewed-top overflow-hidden">
             <div className="container mx-auto px-4">
                 <div className="text-center mb-16">
                     <h2 className="text-4xl font-bold font-oswald uppercase mb-4">İletişim & Konum</h2>

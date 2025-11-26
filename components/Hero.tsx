@@ -5,7 +5,7 @@ import { Phone, MessageCircle } from 'lucide-react';
 
 export default function Hero() {
     return (
-        <section className="relative h-screen w-full flex items-center justify-center overflow-hidden bg-dark-grey text-white skewed-bottom">
+        <section className="relative h-[100svh] w-full flex items-center justify-center overflow-hidden bg-dark-grey text-white skewed-bottom">
             {/* Background Overlay - Replace 'bg-zinc-900' with an actual image in production */}
             <div className="absolute inset-0 bg-zinc-900">
                 <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-40 mix-blend-overlay"></div>
