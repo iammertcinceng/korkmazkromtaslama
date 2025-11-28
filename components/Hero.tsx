@@ -20,10 +20,10 @@ export default function Hero() {
                 >
                     <h1 className="text-5xl md:text-7xl font-bold font-oswald uppercase mb-6 leading-tight">
                         MSA KORKMAZ <br />
-                        <span className="text-primary">SİLİNDİR TAŞLAMA & KROM</span>
+                        <span className="text-primary">SİLİNDİRİK TAŞLAMA & KROM</span>
                     </h1>
                     <p className="text-lg md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto font-light">
-                        Sert krom kaplama ve silindir taşlama işlerinizde 24 saat kesintisiz hizmet.
+                        Sert krom kaplama ve silindirik taşlama işlerinizde 24 saat kesintisiz hizmet.
                     </p>
 
                     <div className="flex flex-col md:flex-row items-center justify-center gap-4">

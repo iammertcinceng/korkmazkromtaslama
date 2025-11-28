@@ -40,13 +40,13 @@ export default function Navbar() {
             <div className="container mx-auto px-4 flex justify-between items-center text-white">
                 {/* Logo */}
                 <Link href="/" className="flex items-center gap-3">
-                    {/* Fallback to text if logo fails, but assuming user provides logo.jpg */}
-                    <div className="relative w-16 h-16 md:w-20 md:h-20 bg-white/10 rounded-full overflow-hidden border-2 border-primary/50">
+                    <div className="relative w-24 h-7 md:w-53 md:h-16 bg-white/95 shadow-lg shadow-white/10">
                         <Image
-                            src="/logo.jpg"
+                            src="/logo.svg"
                             alt="MSA Korkmaz Logo"
                             fill
-                            className="object-cover"
+                            className="object-fill"
+                            priority
                         />
                     </div>
                     <div className="flex flex-col">

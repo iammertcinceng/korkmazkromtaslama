@@ -5,7 +5,7 @@ import { Layers, Hammer, Wrench, Sparkles } from 'lucide-react';
 
 const services = [
     {
-        title: 'Silindir Taşlama',
+        title: 'Silindirik Taşlama',
         description: 'Hassas silindirik taşlama işlemleri ile mikron seviyesinde yüzey kalitesi ve ölçü tamlığı sağlıyoruz.',
         icon: Layers,
     },

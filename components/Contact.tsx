@@ -59,8 +59,8 @@ export default function Contact() {
                                     <div>
                                         <h5 className="font-bold text-lg mb-1">Atölye Adresi</h5>
                                         <p className="text-gray-400">
-                                            Fevzi Çakmak Mahallesi, 10768. Sokak,<br />
-                                            L Blok No: 28F, D:G<br />
+                                            Fevzi Çakmak Mahallesi, 10768. Sokak<br />
+                                            L Blok No: 28F, G<br />
                                             42000 Karatay / KONYA
                                         </p>
                                         <p className="text-green-400 text-sm mt-2 font-bold flex items-center gap-2">
@@ -73,17 +73,17 @@ export default function Contact() {
                                 <div className="flex flex-wrap gap-6 text-sm md:text-base">
                                     <a href="mailto:korkmazkromtaslama@gmail.com" className="flex items-center gap-2 text-white hover:text-primary transition-colors">
                                         <Mail size={20} />
-                                        korkmazkromtaslama@gmail.com
+                                        krkmzaa994@gmail.com
                                     </a>
 
                                     <a href="https://instagram.com/korkmazkromtaslama" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-white hover:text-primary transition-colors">
                                         <Instagram size={20} />
-                                        @korkmazkromtaslama
+                                        korkmazkromtaslama
                                     </a>
 
                                     <a href="https://facebook.com/korkmazkromtaslama" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-white hover:text-primary transition-colors">
                                         <Facebook size={20} />
-                                        MSA Korkmaz Krom
+                                        korkmazkromtaslama
                                     </a>
                                 </div>
                             </div>
@@ -93,10 +93,10 @@ export default function Contact() {
                     {/* Map Area */}
                     <div className="h-full min-h-[300px] bg-gray-800 rounded-lg overflow-hidden shadow-xl border border-white/10">
                         <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3148.686567845684!2d32.5475!3d37.9256!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14d08f7a55555555%3A0x5555555555555555!2sFevzi%20%C3%87akmak%2C%2010768.%20Sk.%20No%3A28%2C%2042050%20Karatay%2FKonya!5e0!3m2!1str!2str!4v1625000000000!5m2!1str!2str"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2896.795909560972!2d32.5787439!3d37.9366997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14d091f825ac191d%3A0xc07857a96ee4a068!2sMSA%20KORKMAZ%20Silindir%20Ta%C5%9Flama%20ve%20sert%20Krom%20Kaplama!5e1!3m2!1str!2str!4v1764331251443!5m2!1str!2str"
                             width="100%"
                             height="100%"
-                            style={{ border: 0, minHeight: '100%' }}
+                            style={{ border: '0', minHeight: '100%' }}
                             allowFullScreen={true}
                             loading="lazy"
                             className="w-full h-full aspect-video"
