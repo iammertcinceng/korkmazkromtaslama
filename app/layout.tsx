@@ -32,7 +32,6 @@ export const metadata: Metadata = {
     "acil teknik hizmet",
     "abdullah korkmaz",
     "muammer korkmaz",
-    "mert çin",
     "ibrahim korkmaz",
     "korkmaz",
     "kaplamacılar sanayi",
@@ -114,7 +113,7 @@ export const metadata: Metadata = {
   },
   metadataBase: new URL('https://korkmazkromtaslama.com.tr'),
   alternates: {
-    canonical: '/',
+    canonical: 'https://korkmazkromtaslama.com.tr',
   },
   openGraph: {
     title: "MSA KORKMAZ | Silindirik Taşlama ve Sert Krom Kaplama",

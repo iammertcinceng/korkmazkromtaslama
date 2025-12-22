@@ -1,0 +1,22 @@
+{
+    "name": "MSA KORKMAZ",
+    "short_name": "MSA KORKMAZ",
+    "description": "Silindirik Taşlama ve Sert Krom Kaplama - Konya",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#E63946",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "/logo.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": [
+        "business",
+        "industrial"
+    ]
+}
