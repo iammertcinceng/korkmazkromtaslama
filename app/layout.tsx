@@ -120,22 +120,8 @@ export const metadata: Metadata = {
     description: "Konya'da silindirik taşlama, sert krom kaplama, torna ve polisaj işlerinizde profesyonel çözüm ortağınız. 7/24 hizmet.",
     url: 'https://korkmazkromtaslama.com.tr',
     siteName: 'MSA KORKMAZ',
-    images: [
-      {
-        url: '/og-image.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'MSA KORKMAZ Silindirik Taşlama ve Sert Krom Kaplama',
-      },
-    ],
     locale: 'tr_TR',
     type: 'website',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: "MSA KORKMAZ | Silindirik Taşlama ve Sert Krom Kaplama",
-    description: "Konya'da silindirik taşlama, sert krom kaplama, torna ve polisaj işlerinizde profesyonel çözüm ortağınız. 7/24 hizmet.",
-    images: ['/twitter-image.jpg'],
   },
   robots: {
     index: true,

@@ -39,7 +39,14 @@ export default function Navbar() {
         >
             <div className="container mx-auto px-4 flex justify-between items-center text-white">
                 {/* Logo */}
-                <Link href="/" className="flex items-center gap-3">
+                <Link
+                    href="/"
+                    className="flex items-center gap-3"
+                    onClick={(e) => {
+                        e.preventDefault();
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }}
+                >
                     <div className="relative w-24 h-7 md:w-53 md:h-16 bg-white/95 shadow-lg shadow-white/10">
                         <Image
                             src="/logo.svg"
