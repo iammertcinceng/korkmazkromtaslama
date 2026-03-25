@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Oswald } from "next/font/google";
-import "./globals.css";
+import "../globals.css";
 import StructuredData from "@/components/StructuredData";
 
 const inter = Inter({
@@ -136,10 +136,16 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: '/logo.svg',
-    shortcut: '/favicon.ico',
-    apple: '/apple-touch-icon.png',
+    shortcut: '/logo.svg',
+    apple: '/pwa-icon.png',
   },
-  manifest: '/site.webmanifest',
+  manifest: '/manifest.json',
+  other: {
+    "apple-mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-status-bar-style": "black-translucent",
+    "apple-mobile-web-app-title": "MSA Muhasebe",
+    "mobile-web-app-capable": "yes",
+  }
 };
 
 export default function RootLayout({
@@ -148,12 +154,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="tr">
+    <html lang="tr" suppressHydrationWarning>
       <head>
         <StructuredData />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+        <meta name="apple-mobile-web-app-title" content="MSA Muhasebe" />
+        <link rel="apple-touch-icon" href="/pwa-icon.png" />
       </head>
       <body
         className={`${inter.variable} ${oswald.variable} antialiased font-sans bg-white text-secondary`}
+        suppressHydrationWarning
       >
         {children}
       </body>
